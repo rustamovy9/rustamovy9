@@ -23,3 +23,4 @@
 Feel free to reach out to me:  
 - **GitHub:** [Rustamov Yusuf](https://github.com/rustamovy9)  
 - **Email:** [yusufrstmv9@gmail.com]  
+- **Telegram:** [@yusufrstmv]  
