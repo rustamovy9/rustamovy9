@@ -12,15 +12,9 @@
   
 ![C#](https://img.shields.io/badge/-C%23-239120?logo=c-sharp&logoColor=white&style=for-the-badge)
 ![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white&style=for-the-badge)
-![.NET Core](https://img.shields.io/badge/-.NET_Core-512BD4?logo=.net&logoColor=white&style=for-the-badge)
+![.NET ](https://img.shields.io/badge/-.NET_Core-512BD4?logo=.net&logoColor=white&style=for-the-badge)
 ![ASP.NET](https://img.shields.io/badge/-ASP.NET_Core-5C2D91?logo=.net&logoColor=white&style=for-the-badge)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white&style=for-the-badge)
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=for-the-badge)
 
 </div>
-
-## 📬 **Connect with Me**  
-Feel free to reach out to me:  
-- **GitHub:** [Rustamov Yusuf](https://github.com/rustamovy9)  
-- **Email:** [yusufrstmv9@gmail.com]  
-- **Telegram:** [@yusufrstmv]  
